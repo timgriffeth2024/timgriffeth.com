@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>404 — Page went to grab coffee | timgriffeth.com</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    :root {
+      --bg: #020617; /* slate-950 */
+      --card: #0b1220;
+      --cyan: #06b6d4;
+      --blue: #2563eb;
+      --text: #e2e8f0;
+      --muted: rgba(255,255,255,.7);
+      --border: rgba(255,255,255,.12);
+    }
+    html,body { height:100%; margin:0; background:var(--bg); color:var(--text); font:16px/1.5 system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, sans-serif; }
+    .wrap { min-height:90%; display:grid; place-items:center; padding:24px; }
+    .card {
+      max-width: 760px; width:100%;
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 28px;
+      box-shadow: 0 30px 80px rgba(0,0,0,.35);
+      position: relative;
+    }
+    .glow {
+      position:absolute; inset:-2px;
+      background:
+        radial-gradient(80% 60% at 50% 0%, rgba(34,211,238,0.10), transparent 60%),
+        radial-gradient(80% 60% at 50% 100%, rgba(37,99,235,0.12), transparent 60%);
+      z-index:-1; filter: blur(40px); opacity:.7;
+    }
+    h1 { margin:0 0 8px; font-size: clamp(28px, 3vw, 40px); }
+    p { margin: 8px 0; color: var(--muted); }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; color:#9aa4b2; }
+    .row { display:flex; gap:10px; flex-wrap:wrap; margin-top:16px; }
+    .btn {
+      display:inline-flex; align-items:center; gap:.5rem;
+      padding:.6rem 1rem; color:#fff; text-decoration:none;
+      background-image: linear-gradient(135deg, var(--cyan), var(--blue));
+      border:1px solid rgba(255,255,255,.2);
+      box-shadow: 0 6px 20px rgba(0,0,0,.25);
+      transition: transform .15s ease, box-shadow .15s ease, opacity .15s ease;
+      font-weight:600; font-size:14px;
+    }
+    .btn:hover { transform: translateY(-1px); box-shadow: 0 10px 28px rgba(0,0,0,.35); opacity:.98; }
+    .btn svg { width:16px; height:16px; }
+    .list { margin: 14px 0 0 0; padding-left: 18px; color: var(--muted); }
+    .hr { height:1px; background: linear-gradient(90deg, transparent, rgba(255,255,255,.2), transparent); border:0; margin:18px 0; }
+    .tiny { font-size:12px; color:#9aa4b2; }
+    .egg { display:inline-block; transform: rotate(-8deg); }
+    .code { display:inline-block; padding:.2rem .4rem; border:1px dashed var(--border); background:#0a101b; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="glow"></div>
+      <h1>404 — Went to grab a coffee ☕</h1>
+      <p>Either the link is stale, or I refactored it into the cornfield. (Small businesses evolve — so do URLs.)</p>
+
+      <div class="row">
+        <a href="/" class="btn" aria-label="Go Home">
+          <!-- home icon -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+               stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 9.5L12 3l9 6.5"></path><path d="M9 22V12h6v10"></path><path d="M3 10v12h18V10"></path>
+          </svg>
+          Go Home
+        </a>
+      </div>
+
+      <hr class="hr" />
+
+      <p class="tiny">
+        Why did the <span class="egg">🐔</span> cross the road? To get to the correct page.
+      </p>
+    </div>
+  </div>
+</body>
+</html>
